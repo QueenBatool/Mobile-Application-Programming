@@ -12,6 +12,4 @@
 | Lab 8 (includes Lab 10) | Gemini (Google) | Helped me while building the Study Planner: ViewModel and loading state (Lab 8) and the Room database (Lab 10). | Built the project myself in Android Studio with Gemini's help. |
 | Lab 8 (fix) | Claude (Anthropic) | Added the missing `countUnfinished()` query to `StudyTaskDao` so the project compiles. | — |
 
-**Other help from Claude:** set up the folder structure of this repository, made sure every project builds, wrote the README, and pushed the work to GitHub.
-
 All Claude work was done on 24 December 2026.
