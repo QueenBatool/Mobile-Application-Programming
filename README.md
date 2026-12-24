@@ -13,3 +13,5 @@
 | `Lab08/` | — | `StudyPlanner` — ViewModel, loading state, Room database, WorkManager reminder |
 
 Each lab folder also has an `ANSWERS.md` with the answers to the lab sheet questions.
+
+AI use is recorded in [`AI_USE_LOG.md`](AI_USE_LOG.md).
