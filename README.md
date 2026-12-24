@@ -10,7 +10,7 @@
 | `Lab04/` | `Lab04Attendance` — activities, composables and state | `StudyPlanner-Part1` — home screen, UI state, previews, Route |
 | `Lab05/` | `Lab05Courses` — intents, Navigation Compose, share sheet | `StudyPlanner-Part2` — task detail screen, navigation, share Intent |
 | `Lab07/` | `Lab07CourseFeedback` — AndroidView (RatingBar, WebView), one Activity + NavHost | `StudyPlanner-Part4` — task list with LazyColumn and a reusable TaskItem |
-| `Lab08/` | — | `StudyPlanner` — ViewModel, loading state, Room database, WorkManager reminder |
+| `Lab08&10/` | — | `StudyPlanner` — ViewModel, loading state, Room database, WorkManager reminder |
 
 Each lab folder also has an `ANSWERS.md` with the answers to the lab sheet questions.
 
