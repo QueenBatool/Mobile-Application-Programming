@@ -11,5 +11,3 @@
 | Lab 7 | Claude (Anthropic) | Wrote the code for the guided tasks (`Lab07CourseFeedback`) and Semester App Part 4 (`StudyPlanner-Part4`), and drafted the answers in `ANSWERS.md`. | Asked for the help, gave it the lab sheet, reviewed the result. |
 | Lab 8 (includes Lab 10) | Gemini (Google) | Helped me while building the Study Planner: ViewModel and loading state (Lab 8) and the Room database (Lab 10). | Built the project myself in Android Studio with Gemini's help. |
 | Lab 8 (fix) | Claude (Anthropic) | Added the missing `countUnfinished()` query to `StudyTaskDao` so the project compiles. | — |
-
-All Claude work was done on 24 December 2026.
